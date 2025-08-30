@@ -18,7 +18,7 @@ body{
     box-shadow: 0 0 10px 1px lightgray;
     
 }
-.score_container{
+.score-container{
     height: 4rem;
     width: 36rem;
     background-color: grey;
